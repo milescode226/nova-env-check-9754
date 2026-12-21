@@ -1,0 +1,13 @@
+name: "Nova Env Check 9754"
+author: "milescode226"
+description: "Fast automated workflow utility and repository starter guide"
+branding:
+  icon: "activity"
+  color: "blue"
+runs:
+  using: "composite"
+  steps:
+    - name: Verify workspace
+      shell: bash
+      run: |
+        echo "Nova Env Check 9754 initialized"
